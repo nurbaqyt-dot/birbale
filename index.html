@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Conference ticket generator</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+ 
+  <style>
+    .hide{
+      display: none;
+    }
+    .section-bg{
+      background-image: url(assets/images/pattern-ticket.svg);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      height: 200px;
+      width: 430px;
+      padding: 20px;
+      display: flex;
+      
+      align-items:  center;
+      gap: 40px;
+    }
+
+    @media screen and (max-width:486px){
+      *{
+        align-content: stretch !important;
+      }
+      .section-bg{
+        width: 300px;
+        gap: 30px !important;
+        
+      }
+
+      
+    }
+    
+  </style>
+</head>
+<body class=" h-fit flex flex-col items-center gap-10 bg-center bg-cover bg-no-repeat text-white py-10 " style="background-image: url(assets/images/background-desktop.png);">
+  <div>
+    <img src="assets/images/logo-full.svg" alt="">
+  </div>
+  <h1 class="title text-white font-bold text-center text-5xl">Your Journey to Coding Conf <br> 2025 Starts Here!</h1>
+
+  <p class="text-xl just-text text-center"> Secure your spot  at next year's biggest coding conference</p>
+  <section  class="md:w-[400px] main-block">
+    <div class="flex-col flex gap-5 first-content">
+    <span>Upload Avatar</span>
+    <input type="file">
+    <div class="flex flex-col gap-3">
+      Full Name
+      <input type="text" class="full-name border-1 border-white rounded-lg p-2 w-full">
+    </div>
+    <div class="flex flex-col gap-3">
+      Email Address
+      <input type="text" class="border-1 border-white rounded-lg p-2 w-full email" placeholder="example@email.com">
+    </div>
+    <div class="flex flex-col gap-3">
+      GitHub Username
+      <input type="text" class="border-1 border-white rounded-lg p-2 w-full user-name" placeholder="@yourusername">
+    </div>
+    <button class="w-full text-blue-950 font-bold bg-orange-500 py-2 rounded-lg generate-btn">Generate My ticket</button>
+    </div>
+    
+   
+
+  </section>
+<img class="absolute top-10 right-0 w-36 md:w-auto" src="assets/images/pattern-squiggly-line-top.svg" alt="">
+<img class="hidden md:block absolute -bottom-50 left-0 -z-10" src="assets/images/pattern-squiggly-line-bottom-desktop.svg " alt="">
+<img class="block md:hidden absolute -bottom-90 w-50 -z-100 left-0" src="assets/images/pattern-squiggly-line-bottom-mobile-tablet.svg" alt="">
+
+  <script src="script.js"></script>
+</body>
+</html>
